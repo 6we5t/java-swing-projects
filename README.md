@@ -1,13 +1,13 @@
 # Java Swing 실습 프로젝트
 
-2026-2 문제해결및실습:Java 실습 결과물. 각 폴더의 original은 기본 코드, enhanced는 기능 확장 코드입니다.
+2026-2 문제해결및실습:Java 기능 확장 결과물입니다. 제공된 기본 코드(Normal)는 제외하고 Add, add, AddMethod 폴더의 Java 소스만 정리했습니다.
 
-- Plate4x4Frame: 색상 교환 및 초기화
-- BlockMovingByKeyFrame: 방향키 이동 및 색상 순환
-- BlockCreationAndDraggingFrame: 블록 생성, 드래그, 선택, 삭제 및 순서 변경
-- MoneyChangerFrame: 화폐 선택, 환산, 잔액 및 예외 처리
+| 프로젝트 | 추가 기능 |
+| --- | --- |
+| Plate4x4Frame | 색상 위치 교환, 초기화, 선택 안내 및 테두리, ColorManager 분리 |
+| BlockMovingByKeyFrame | 마우스 클릭으로 블록 색상 순환 |
+| BlockCreationAndDraggingFrame | 블록 선택 테두리, Delete 키 삭제, 더블 클릭으로 맨 앞으로 이동 |
+| MoneyChangerFrame | 화폐 단위 추가, 사용 여부 선택, 전체 개수 및 잔액 표시, 초기화, 입력 예외 처리 |
 
-## 실행
-JDK 설치 후 원하는 original 또는 enhanced 폴더에서 `javac -encoding UTF-8 클래스명.java` 및 `java 클래스명` 실행. 동일 클래스명의 두 버전은 별도로 컴파일합니다.
-
-소스에 작성자 이름과 학번이 포함되어 있으므로 비공개 저장소 사용을 권장합니다.
+## 실행 방법
+JDK 설치 후 각 프로젝트의 src 폴더에서 `javac -encoding UTF-8 클래스명.java`와 `java 클래스명`을 실행합니다.
